@@ -7,13 +7,13 @@ Solve "works on my machine" issues by highlighting missing keys, showing differe
 ## Installation
 
 ```bash
-go install github.com/nikhilesh/envdiff/cmd/envdiff@latest
+go install github.com/nikhileshva/envdiff/cmd/envdiff@latest
 ```
 
 Or build from source:
 
 ```bash
-git clone https://github.com/nikhilesh/envdiff.git
+git clone https://github.com/nikhileshva/envdiff.git
 cd envdiff
 make install
 ```
@@ -119,7 +119,7 @@ envdiff diff .env .env.production.example --format json | jq '.missing'
 ## Library Usage
 
 ```go
-import "github.com/nikhilesh/envdiff/pkg/envfile"
+import "github.com/nikhileshva/envdiff/pkg/envfile"
 
 // Parse
 local, _ := envfile.Parse(".env")

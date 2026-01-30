@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"github.com/fatih/color"
-	"github.com/nikhilesh/envdiff/pkg/envfile"
+	"github.com/nikhileshva/envdiff/pkg/envfile"
 )
 
 // Options controls output formatting.

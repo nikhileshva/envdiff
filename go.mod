@@ -1,4 +1,4 @@
-module github.com/nikhilesh/envdiff
+module github.com/nikhileshva/envdiff
 
 go 1.25.5
 

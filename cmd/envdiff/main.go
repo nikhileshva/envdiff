@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/nikhilesh/envdiff/internal/diff"
-	"github.com/nikhilesh/envdiff/internal/merge"
-	"github.com/nikhilesh/envdiff/internal/output"
-	"github.com/nikhilesh/envdiff/pkg/envfile"
+	"github.com/nikhileshva/envdiff/internal/diff"
+	"github.com/nikhileshva/envdiff/internal/merge"
+	"github.com/nikhileshva/envdiff/internal/output"
+	"github.com/nikhileshva/envdiff/pkg/envfile"
 	"github.com/spf13/cobra"
 )
 

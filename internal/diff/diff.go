@@ -4,7 +4,7 @@ package diff
 import (
 	"fmt"
 
-	"github.com/nikhilesh/envdiff/pkg/envfile"
+	"github.com/nikhileshva/envdiff/pkg/envfile"
 )
 
 // Compare parses two env files and returns their differences.

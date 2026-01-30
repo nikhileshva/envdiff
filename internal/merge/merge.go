@@ -4,7 +4,7 @@ package merge
 import (
 	"fmt"
 
-	"github.com/nikhilesh/envdiff/pkg/envfile"
+	"github.com/nikhileshva/envdiff/pkg/envfile"
 )
 
 // MergeFiles parses two env files and merges them using the specified strategy.
